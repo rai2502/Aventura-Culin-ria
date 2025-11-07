@@ -1,0 +1,86 @@
+/* === Estilo geral === */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #ffe5b4; /* Laranja claro */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* === Títulos === */
+h1, h2, h3 {
+    color: #a63e00;
+    text-align: center;
+    margin-top: 30px;
+}
+
+/* === Texto === */
+p, blockquote, ul, ol {
+    max-width: 800px;
+    margin: 10px auto;
+    text-align: justify;
+}
+
+/* === Citação === */
+blockquote {
+    font-style: italic;
+    border-left: 4px solid #ff9b42;
+    padding-left: 15px;
+    color: #444;
+    background-color: #fff3e0;
+}
+
+/* === Centralização total da imagem === */
+.image-container {
+    display: flex;
+    justify-content: center;  /* Centraliza horizontalmente */
+    align-items: center;      /* Centraliza verticalmente */
+    height: 100vh;            /* Ocupa 100% da altura da tela */
+    flex-direction: column;
+    background-color: #ffe5b4; /* Mantém o fundo laranja */
+    margin: 0;
+    padding: 0;
+}
+
+img {
+    display: block;
+    margin: 30px auto;
+    max-width: 500px;
+    width: 100%;
+    border-radius: 10px;
+   
+}
+
+/* === Tabela === */
+table {
+    margin: 40px auto;
+    border-collapse: collapse;
+    width: 60%;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    border-radius: 6px;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #a63e00;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #ffd8a8;
+}
+
+td[colspan="2"] {
+    text-align: center;
+    font-style: italic;
+    background-color: #fff0db;
+}
+
